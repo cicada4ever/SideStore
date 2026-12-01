@@ -1,8 +1,6 @@
 name: Add artifact links to pull request and related issues
 on:
-  workflow_run:
-    workflows: [Pull Request SideStore build]
-    types: [completed]
+  workflow_dispatch:
 
 jobs:
   artifacts-url-comments:
